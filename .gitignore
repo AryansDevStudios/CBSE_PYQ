@@ -9,6 +9,8 @@
 !.yarn/plugins
 !.yarn/releases
 !.yarn/versions
+cbse_env/
+cbse_downloads/
 
 # testing
 /coverage
@@ -46,3 +48,4 @@ next-env.d.ts
 /public/Mathematics/
 /public/Science/
 /public/Social_Science/
+/public/Information_Technology/
